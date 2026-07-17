@@ -1,0 +1,219 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Quicksand',sans-serif;
+
+    background:#fff7fb;
+
+    color:#444;
+
+}
+
+.container{
+
+    max-width:1200px;
+
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:300px 1fr;
+
+    gap:30px;
+
+    padding:20px;
+
+}
+
+aside{
+
+    background:#f8d7e8;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    position:sticky;
+
+    top:20px;
+
+    height:max-content;
+
+}
+
+aside img{
+
+    width:170px;
+
+    border-radius:50%;
+
+    border:5px solid white;
+
+    margin-bottom:20px;
+
+}
+
+aside h1{
+
+    color:#9d4edd;
+
+    font-size:24px;
+
+}
+
+aside p{
+
+    margin:10px 0 20px;
+
+}
+
+.linha{
+
+    width:70%;
+
+    height:2px;
+
+    background:white;
+
+    margin:20px auto;
+
+}
+
+aside h3{
+
+    margin:20px 0 10px;
+
+    color:#9d4edd;
+
+}
+
+aside ul{
+
+    list-style:none;
+
+}
+
+aside li{
+
+    margin:8px 0;
+
+}
+
+main{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+section{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+section h2{
+
+    color:#9d4edd;
+
+    margin-bottom:20px;
+
+}
+
+section p{
+
+    line-height:1.8;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+
+    gap:15px;
+
+}
+
+.card{
+
+    background:#f8d7e8;
+
+    padding:18px;
+
+    text-align:center;
+
+    border-radius:12px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    background:#e8c0d8;
+
+    transform:translateY(-5px);
+
+}
+
+blockquote{
+
+    margin-top:20px;
+
+    background:#fff2f8;
+
+    padding:20px;
+
+    border-left:5px solid #9d4edd;
+
+    border-radius:10px;
+
+    font-style:italic;
+
+}
+
+blockquote span{
+
+    display:block;
+
+    margin-top:10px;
+
+    color:#888;
+
+}
+
+@media(max-width:900px){
+
+.container{
+
+    grid-template-columns:1fr;
+
+}
+
+aside{
+
+    position:static;
+
+}
+
+}
